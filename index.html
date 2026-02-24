@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<body>
+
+<canvas id="butterflyCanvas"></canvas>
+<canvas id="natureCanvas"></canvas>
+
+<!-- Cinematic Intro Overlay -->
+<div id="intro">
+     <!-- Dark Background Glow -->
+    <div class="intro-bg"></div>
+
+    <!-- Curtain Hands -->
+    <div class="curtain left-hand"></div>
+    <div class="curtain right-hand"></div>
+
+    <!-- Flash Light -->
+    <div class="flash"></div>
+
+    <!-- Name Section -->
+    <div class="name-container">
+        <h1 id="intro-name"></h1>
+    </div>
+
+    <!-- Profile Section -->
+    <div class="profile-section">
+        <img src="profile.jpg" alt="Profile Photo" class="profile-photo">
+
+        <div class="details">
+            <h2 class="detail-item">Data Analyst Student</h2>
+            <p class="detail-item">Passionate about transforming data into insights.</p>
+            <p class="detail-item">Python • SQL • HTML and CSS </p>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<!-- ADD THIS LINE RIGHT HERE -->
+<div id="main-content">
+
+    <div class="sidebar">
+        <div class="logo">MyPortfolio</div>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="main">
+
+        <div class="topbar">
+            <button onclick="toggleMenu()">☰</button>
+            <h3>Dashboard</h3>
+        </div>
+
+        <section class="hero">
+            <div>
+                <h1>Hello, I'm Sahana</h1>
+                <p>I am final-year engineering student specializing in Information Science and Engineering.</p>
+               
+            </div>
+
+            <img src="profile.jpg" class="profile-photo">
+        </section>
+
+        <div class="grid">
+            <div class="card">
+                <h2 class="counter" data-target="2">0</h2>
+                <p>Projects</p>
+            </div>
+
+            <div class="card">
+                <h2 class="counter" data-target="4">0</h2>
+                <p>Skills</p>
+            </div>
+
+            <div class="card">
+                <h2 class="counter" data-target="3">0</h2>
+                <p>Certifications</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>  <!-- CLOSE main-content HERE -->
+
+<script src="script.js"></script>
+
+</body>
